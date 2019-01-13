@@ -1,0 +1,33 @@
+# Aufbauplan BLTouch
+
+### Was wird benötigt?
+- BLTouch
+- BLTouch Mount - [Link](https://github.com/MarlinFirmware/Marlin)
+- Leitungen zum verdrahten (Servo-Verlängerungen fand ich praktisch)
+
+### BLTouch Mount
+Aufgrund der Wärme im Druckkopf sollte der Halter die Wärme auch aushalten können. Ich habe meinen Halter mit ABS drucken lassen, PETG soll angeblich aber auch funktionieren.
+
+### Montage
+Der Halter kann man direkt mit mit der oberen Abdeckung des Druckkopfs verschrauben. Zu beachten ist, dass der Halter am Ende so weit wie möglich vom Hotend entfernt verschraubt wird (siehe Bild).
+((Bild einfügen))
+
+### Verdrahten
+!! Hier gibt es zwei Möglichkeiten, bei der ich näher auf die von mir genutzte Möglichkeit eingehen werde. Die andere Möglichkeit werde ich hinterher nur exemplarisch darstellen !!
+
+Methode 1:
+- Platine des Druckkopfs demontieren und zwei Pins wie im Bild anlöten
+![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/01_BLTouch_Hotend.jpg)
+- Vom BLTouch Signal und Ground mit einem 2-poligen Dupont Stecker konfektionieren. Vorteil ist, dass man bei Bedarf die Verbindung trennen kann
+- Die anderen 3 Signale auch mit einem 3-poligen Dupont Stecker konfektionieren und die Leitungslänge nur so lang wählen, dass dieser aus dem Druckkopf rauskommt
+((Bild einfügen))
+- Mit 2-3 Servo Verlängerungen die Leitungen parallel zur restlichen Leitungskette verlegen, so dass man am Ende kurz vor dem Verbinder in den Anycubic ankommt
+((Bild einfügen))
+- Von den markierten Kontakten (Stiftleiste ist markiert und auch schon verlötet) eine Leitung nach außen legen, die man dann mit der "von oben" kommenden Leitung verbinden kann
+![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/02_BLTouch_Trigorilla.jpg)
+((Bild einfügen))
+- Fertig! :-)
+
+Methode 2:
+Hier werden alle 5 Leitungen vom BLTouch in den Anycubic reingezogen. Die beiden Signale, die vorher an die Hotend Platine angelötet wurden, werden hier direkt an die durchgeschliffenen Kontakte angelötet.
+(Bild wird nachgereicht)
