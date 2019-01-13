@@ -9,7 +9,7 @@ Mit diesem Wiki sollen Installationshinweise und Erfahrungen zum Anycubic und de
 
 ### Installation und Konfiguration
 
-- [Aufbauplan BLTouch](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki/Aufbauplan_BLTouch) - Einbauhilfe zum Einbau/Verkabelung BLTouch.
+- [Aufbauplan BLTouch](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki/Aufbauplan BLTouch) - Einbauhilfe zum Einbau/Verkabelung BLTouch.
 - [Anpassung Konfiguration](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki/Anpassung_Konfiguration_BLTouch) - Notwendige Anpassungen zur Nutzung BLTouch.
 
 ## Essential Marlin Resources
