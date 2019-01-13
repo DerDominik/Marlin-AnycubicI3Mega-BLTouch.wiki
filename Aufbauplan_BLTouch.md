@@ -10,6 +10,7 @@ Aufgrund der Wärme im Druckkopf sollte der Halter die Wärme auch aushalten kö
 
 ### Montage
 Der Halter kann man direkt mit mit der oberen Abdeckung des Druckkopfs verschrauben. Zu beachten ist, dass der Halter am Ende so weit wie möglich vom Hotend entfernt verschraubt wird (siehe Bild).
+Damit der BLTouch korrekt funktionieren kann, müsst ihr auch den Weg des BLTouch Pins prüfen. Im ausgefahrenen Zustand muss der Pin tiefer als die Nozzle sein, im eingefahrenen Zustand muss der Pin überhalb der Nozzle sein. Ihr müsst daher unter Umständen die Höhe des Halters über Unterleg-Scheiben anpassen.
 ((Bild einfügen))
 
 ### Verdrahten
