@@ -14,8 +14,9 @@ Der Halter kann man direkt mit mit der oberen Abdeckung des Druckkopfs verschrau
 
 ### Verdrahten
 !! Hier gibt es zwei Möglichkeiten, bei der ich näher auf die von mir genutzte Möglichkeit eingehen werde. Die andere Möglichkeit werde ich hinterher nur exemplarisch darstellen !!
+Methode 1 hat den Vorteil, dass man zwei Leitungen des BLTouch direkt an die Hotend-Platine anlöten kann, da diese über die bestehende Leitungskette schon mit dem Mainboard verbunden sind. Allerdings ist das anlöten etwas fricklig, weswegen sich für Ungeübte eher Method 2 anbietet.
 
-Methode 1:
+#### Methode 1
 - Platine des Druckkopfs demontieren und zwei Pins wie im Bild anlöten
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/01_BLTouch_Hotend.jpg)
 - Vom BLTouch Signal und Ground mit einem 2-poligen Dupont Stecker konfektionieren. Vorteil ist, dass man bei Bedarf die Verbindung trennen kann
@@ -28,6 +29,10 @@ Methode 1:
 ((Bild einfügen))
 - Fertig! :-)
 
-Methode 2:
-Hier werden alle 5 Leitungen vom BLTouch in den Anycubic reingezogen. Die beiden Signale, die vorher an die Hotend Platine angelötet wurden, werden hier direkt an die durchgeschliffenen Kontakte angelötet.
+#### Methode 2
+Hier werden alle 5 Leitungen vom BLTouch in den Anycubic reingezogen. Die beiden Signale, die vorher an die Hotend Platine angelötet wurden, können hierbei am Mainboard angelötet werden.
 (Bild wird nachgereicht)
+
+### Quelle
+BLTouch Mount - https://www.thingiverse.com/thing:2824005
+BLTouch Verdrahtung - https://www.thingiverse.com/groups/anycubic-i3-mega/forums/general/topic:29250 bzw. https://www.thingiverse.com/asset:77951
