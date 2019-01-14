@@ -1,3 +1,4 @@
+
 # Konfiguration BLTouch
 
 ### Was wird benötigt?
@@ -19,3 +20,27 @@ Bevor es an die Einstellung des BLTouch geht, prüft bitte folgende Stellen in d
 
 Bitte prüft diese Einstellungen, kompiliert die Firmware mit diesen Änderungen und prüft dann das Verhalten eures Druckers.
 Sollte alles korrekt sein, dann geht es weiter mit den BLTouch-spezifischen Einstellungen.
+
+###BLTouch-Konfiguration
+Folgende Zeilen in der Datei Configuration.h sind zum Einstellen des BLTouch noch notwendig, bzw. müssen auf die eigenen Bedürfnisse angepasst werden:
+
+- Zeile 785 -> Abstand BLTouch zur Nozzle auf der X-Achse (ist der BLTouch links von der Nozzle montiert, hier einen negativen Wert eintragen; ansonsten einen positivieren Wert)
+- Zeile 786 -> Abstand BLTouch zur Nozzle auf der Y-Achse (da beim Stock Druckkopf der BLTouch Halter nicht anders montiert werden kann, ist hier ein negativer Wert einzutragen)
+- Zeile 787 -> Abstand BLTouch zur Nozzle auf der Z-Achse (anfangs erstmal auf 0 einstellen; Einstellung wird hinterher vorgenommen)
+- Zeile 982-986 -> Hier könnt ihr das BLTouch Messverfahren auswählen. Ich habe mich für AUTO_BED_LEVELING_BILINEAR entschieden, da dies am meisten Sinn macht. Erläuterung zu jedem einzelnen Modus findet ihr direkt in der Konfigurations-Datei
+- Zeile 1029 -> Anzahl der Messpunkte (3 bedeutet ein 3x3 Raster)
+- Zeile 1033-1036 -> Hier definiert ihr die äußeren Ecken des Messrasters. Ich habe versucht, die äußersten Kanten anzufahren bzw. auszumessen
+
+Für den ersten Test könnt ihr also obige Zeile anpassen, eine Firmware kompilieren und flashen.
+
+Folgende Tests bieten sich anfangs an:
+
+- M280 P0 S10 (Pin wird ausgefahren)
+- M280 P0 S90 (Pin wird eingezogen)
+- G28 (Homing sollte wie üblich erfolgen)
+- G1 Z20 (Z-Achse anheben)
+- G1 X110 Y110 Z150 (Druckkopf mittig und auf Höhe Z=150 posistionieren)
+- G29 (Achse fährt auf den ersten Messpunkt (X10 Y10) , der Pin wird ausgefahren und der Druckkopf fährt runter)
+
+Beim ersten Runterfahren des Druckkopfs kann man den Servo Pin des BLTouch eindrücken, um die Funktion zu testen. Wenn der Druckkopf danach auf den nächsten Messpunkt fährt, dann wird der BLTouch korrekt erkannt und alles ist gut.
+**Sollte beim eindrücken des Pins nichts passieren, dann den Drucker SOFORT ausschalten**
