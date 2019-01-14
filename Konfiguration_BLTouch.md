@@ -21,7 +21,7 @@ Bevor es an die Einstellung des BLTouch geht, prüft bitte folgende Stellen in d
 Bitte prüft diese Einstellungen, kompiliert die Firmware mit diesen Änderungen und prüft dann das Verhalten eures Druckers.
 Sollte alles korrekt sein, dann geht es weiter mit den BLTouch-spezifischen Einstellungen.
 
-###BLTouch-Konfiguration
+### BLTouch-Konfiguration
 Folgende Zeilen in der Datei Configuration.h sind zum Einstellen des BLTouch noch notwendig, bzw. müssen auf die eigenen Bedürfnisse angepasst werden:
 
 - Zeile 785 -> Abstand BLTouch zur Nozzle auf der X-Achse (ist der BLTouch links von der Nozzle montiert, hier einen negativen Wert eintragen; ansonsten einen positivieren Wert)
