@@ -34,7 +34,7 @@ Die erste Methode hat den Vorteil, dass man zwei Leitungen des BLTouch direkt an
 
 #### Methode 2
 Hierbei werden alle 5 Leitungen vom BLTouch in den Anycubic gezogen. Die beiden Signale, die vorher an die Hotend Platine angelötet wurden, können hierbei am Mainboard angelötet werden. Die Lötpunkte sind hierbei etwas größer, was den Anschluss unter Umständen einfacher machen kann<br>
-(Bild wird nachgereicht)
+![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/06_BLTouch_Alternative.jpg)
 
 ### Quelle
 BLTouch Mount - https://www.thingiverse.com/thing:2824005
