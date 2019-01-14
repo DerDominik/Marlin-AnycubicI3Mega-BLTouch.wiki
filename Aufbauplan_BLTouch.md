@@ -19,15 +19,15 @@ Hier gibt es zwei Möglichkeiten, bei der ich näher auf die von mir genutzte M�
 Die erste Methode hat den Vorteil, dass man zwei Leitungen des BLTouch direkt an die Hotend-Platine anlöten kann, da diese über die bestehende Leitungskette schon mit dem Mainboard verbunden sind. Allerdings ist das anlöten etwas fricklig, weswegen sich für Ungeübte unter Umständen die zweite Methode anbietet.
 
 #### Methode 1
-- Abdeckung des Druckkopfs sowie die Interface-Platine demontieren und die beiden Pins wie im Bild anlöten (es handelt sich um die beiden äußeren Pins auf der rechten Seite der unteren Leiste)
+- Abdeckung des Druckkopfs sowie die Interface-Platine demontieren und die beiden Pins wie im Bild anlöten (es handelt sich um die beiden äußeren Pins auf der rechten Seite der unteren Leiste)<br>
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/01_BLTouch_Hotend.jpg)
 - Vom BLTouch Signal und Ground (Schwarz und Weiß) mit einem 2-poligen Dupont Stecker konfektionieren. Vorteil ist, dass man bei Bedarf die Verbindung trennen kann
-- Die anderen 3 Signale auch mit einem 3-poligen Dupont Stecker konfektionieren und die Leitungslänge nur so lang wählen, dass dieser aus dem Druckkopf rauskommt
-![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/03_BLTouch_Druckkopf.jpg)
+- Die anderen 3 Signale auch mit einem 3-poligen Dupont Stecker konfektionieren und die Leitungslänge nur so lang wählen, dass dieser aus dem Druckkopf rauskommt<br>
+![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/03_BLTouch_Druckkopf.jpg)<br>
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/04_BLTouch_Druckkopf.jpg)
-- Mit 2-3 Servo Verlängerungen die Leitungen parallel zur restlichen Leitungskette verlegen, so dass man am Ende kurz vor dem Verbinder in den Anycubic ankommt
+- Mit 2-3 Servo Verlängerungen die Leitungen parallel zur restlichen Leitungskette verlegen, so dass man am Ende kurz vor dem Verbinder in den Anycubic ankommt<br>
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/05_BLTouch_Verbinder.jpg)
-- Von den markierten Kontakten (Stiftleiste ist markiert und auch schon verlötet) eine Leitung nach außen legen, die man dann mit der "von oben" kommenden Leitung verbinden kann
+- Von den markierten Kontakten (Stiftleiste ist markiert und auch schon verlötet) eine Leitung nach außen legen, die man dann mit der "von oben" kommenden Leitung verbinden kann<br>
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/02_BLTouch_Trigorilla.jpg)
 - Selbst habe ich das untere Gehäuseblech des Anycubic weggelassen, daher konnte ich die Leitung ohne Probleme nach außen legen. Durch die Lüftungsschlitze sollte es jedoch auch kein Problem sein
 - Fertig! :-)
