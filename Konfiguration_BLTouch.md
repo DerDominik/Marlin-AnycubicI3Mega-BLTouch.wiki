@@ -1,10 +1,12 @@
 
+
 # Konfiguration BLTouch
 
 ### Was wird benötigt?
-- Fertig verdrahteten BLTouch
+- Fertig verdrahteter BLTouch
 - Grundkenntnisse in Marlin-Konfiguration
 - Grundkenntnnise im Kompilieren der Marlin-Firmware
+- Möglicheit, um einzelne GCode-Befehle abzusetzen
 - Ausdauer, bis die Konfiguration funktioniert ;-)
 
 ### Marlin-Konfiguration
@@ -35,6 +37,8 @@ Für den ersten Test könnt ihr also obige Zeile anpassen, eine Firmware kompili
 
 Folgende Tests bieten sich anfangs an:
 
+- M502 (Einstellung aus Firmware laden)
+- M500 (Einstellungen im EEPROM speichern)
 - M280 P0 S10 (Pin wird ausgefahren)
 - M280 P0 S90 (Pin wird eingezogen)
 - G28 (Homing sollte wie üblich erfolgen)
@@ -44,3 +48,26 @@ Folgende Tests bieten sich anfangs an:
 
 Beim ersten Runterfahren des Druckkopfs kann man den Servo Pin des BLTouch eindrücken, um die Funktion zu testen. Wenn der Druckkopf danach auf den nächsten Messpunkt fährt, dann wird der BLTouch korrekt erkannt und alles ist gut.<br>
 **Sollte beim eindrücken des Pins nichts passieren, dann den Drucker SOFORT ausschalten**
+
+Wenn es bis hierhin keine Probleme gegeben haben sollte, dann könnt erneut den G29 Befehl ausführen und komplett abschließen lassen.
+Hierbei sollte das eingestellte Raster abgefahren werden und jeder einzelne Messpunkt mit dem BLTouch gemessen werden.
+Zum Abschluss seht ihr auf der Konsole die Messergebnisse.
+
+Als nächstest geht es wieder an die Konfiguration der Firmware.
+Hier kommentiert ihr die Zeile 909 aus ("//" am Anfang der Zeile einfügen), kompiliert die Firmware neu und flasht diese.<br>
+**!! Achtung !! Hiermit wird der Software-Endstop deaktiviert !! Wenn ihr jetzt nicht aufpasst, dann könnt ihr unter Umständen in die Mechanik bzw. das Heizbett fahren !!**
+
+Folgende Schritte ausführen:
+- G28 (Homing wird gestartet)
+- G1 Z5 (Druckkopf anheben)
+- G29 (Messpunkte mit BLTouch anfahren)
+- G1 X110 Y110 Z5 (Druckkopf wieder mittig anfahren)
+- In langsamen Schritten den Druckkopf absenken, bis ihr die richtige Höhe von Nozzle zum Heizbett erreicht habt (Blatt Papier oder Kassenbon zwischenlegen)
+- Mit M114 die aktuelle Position auslesen
+Die Z-Position ist euer Z-Offset, der für den BLTouch notwendig ist.
+- Zum Test M851 "Z-Wert" eingeben (z.B. M851 Z-0.5)
+- M500 (Wert im EEPROM speichern)
+- Homing erneut ausführen (G28 und G29)
+- G1 X110 Y110 Z5 (Druckkopf wieder mittig anfahren)
+
+Wenn ihr jetzt wieder langsam den Druckkopf absenkt und auf Z=0 fahrt, dann sollte der Abstand wie vorher ermittelt passen.
