@@ -17,10 +17,13 @@ Bevor es an die Einstellung des BLTouch geht, prüft bitte folgende Stellen in d
 
 - Zeile 383-385 -> PID Tuning Nozzle
 - Zeile 440-442 -> PID Tuning Heatbed
+- Zeile 559-569 -> Stepper Typ (Stock Stepper lauten A4988)
+- Zeile 857-868 -> Drehrichtung aller Stepper-Motoren
 - Zeile 888-889 -> Maximaler Verfahrweg ab Position 0 (X ist etwas mehr, da ich die Funktion Clean Nozzle nutze)
 - Zeile 892-894 -> Offset des Endstops zur Position 0
 
 Bitte prüft diese Einstellungen, kompiliert die Firmware mit diesen Änderungen und prüft dann das Verhalten eures Druckers.
+Zum Testen der Drehrichtung aller Steppermotoren den Druckkopf von Hand mittig positionieren und dann mit GCodes oder dem Drucker-Display vorsichtig mit minimalen Schritten jede Achse einzeln verfahren.
 Sollte alles korrekt sein, dann geht es weiter mit den BLTouch-spezifischen Einstellungen.
 
 ###BLTouch-Konfiguration
