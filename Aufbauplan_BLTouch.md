@@ -11,7 +11,7 @@ Aufgrund der Wärme im Druckkopf sollte der Halter die Wärme auch aushalten kö
 ### Montage
 Der Halter kann man direkt mit mit der oberen Abdeckung des Druckkopfs verschrauben. Zu beachten ist, dass der Halter so weit wie möglich vom Hotend entfernt angebracht und verschraubt wird<br>
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/00_BLTouch_Halter.jpg)<br>
-Damit der BLTouch korrekt funktionieren kann, müsst ihr auch den Weg des BLTouch Pins prüfen. Im ausgefahrenen Zustand muss der Pin tiefer als die Nozzle sein, im eingefahrenen Zustand muss der Pin überhalb der Nozzle sein. Ihr müsst daher unter Umständen die Höhe des Halters mit Unterlegscheiben anpassen.
+Damit der BLTouch korrekt funktionieren kann, müsst ihr auch den Weg des BLTouch Pins prüfen. Im ausgefahrenen Zustand muss der Pin tiefer als die Nozzle sein, im eingefahrenen Zustand muss der Pin überhalb der Nozzle sein. Ihr müsst daher unter Umständen die Höhe des Halters mit Unterlegscheiben anpassen<br>
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/00_BLTouch_Halter02.jpg)
 
 ### Verdrahten
