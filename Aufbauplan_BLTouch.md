@@ -37,5 +37,5 @@ Hierbei werden alle 5 Leitungen vom BLTouch in den Anycubic gezogen. Die beiden 
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/06_BLTouch_Alternative.jpg)
 
 ### Quelle
-BLTouch Mount - https://www.thingiverse.com/thing:2824005
+BLTouch Mount - https://www.thingiverse.com/thing:2824005<br>
 BLTouch Verdrahtung - https://www.thingiverse.com/groups/anycubic-i3-mega/forums/general/topic:29250 bzw. https://www.thingiverse.com/asset:77951
