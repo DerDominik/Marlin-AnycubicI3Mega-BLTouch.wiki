@@ -24,7 +24,7 @@ Sollte alles korrekt sein, dann geht es weiter mit den BLTouch-spezifischen Eins
 ### BLTouch-Konfiguration
 Folgende Zeilen in der Datei Configuration.h sind zum Einstellen des BLTouch noch notwendig, bzw. müssen auf die eigenen Bedürfnisse angepasst werden:
 
-- Zeile 785 -> Abstand BLTouch zur Nozzle auf der X-Achse (ist der BLTouch links von der Nozzle montiert, hier einen negativen Wert eintragen; ansonsten einen positivieren Wert)
+- Zeile 785 -> Abstand BLTouch zur Nozzle auf der X-Achse (ist der BLTouch links von der Nozzle montiert, hier einen negativen Wert eintragen; ansonsten einen positiven Wert)
 - Zeile 786 -> Abstand BLTouch zur Nozzle auf der Y-Achse (da beim Stock Druckkopf der BLTouch Halter nicht anders montiert werden kann, ist hier ein negativer Wert einzutragen)
 - Zeile 787 -> Abstand BLTouch zur Nozzle auf der Z-Achse (anfangs erstmal auf 0 einstellen; Einstellung wird hinterher vorgenommen)
 - Zeile 982-986 -> Hier könnt ihr das BLTouch Messverfahren auswählen. Ich habe mich für AUTO_BED_LEVELING_BILINEAR entschieden, da dies am meisten Sinn macht. Erläuterung zu jedem einzelnen Modus findet ihr direkt in der Konfigurations-Datei
