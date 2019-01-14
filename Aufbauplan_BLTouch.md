@@ -22,12 +22,12 @@ Methode 1 hat den Vorteil, dass man zwei Leitungen des BLTouch direkt an die Hot
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/01_BLTouch_Hotend.jpg)
 - Vom BLTouch Signal und Ground mit einem 2-poligen Dupont Stecker konfektionieren. Vorteil ist, dass man bei Bedarf die Verbindung trennen kann
 - Die anderen 3 Signale auch mit einem 3-poligen Dupont Stecker konfektionieren und die Leitungslänge nur so lang wählen, dass dieser aus dem Druckkopf rauskommt
-((Bild einfügen))
+![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/03_BLTouch_Druckkopf.jpg =500x)
+![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/04_BLTouch_Druckkopf.jpg =500x)
 - Mit 2-3 Servo Verlängerungen die Leitungen parallel zur restlichen Leitungskette verlegen, so dass man am Ende kurz vor dem Verbinder in den Anycubic ankommt
-((Bild einfügen))
+![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/05_BLTouch_Verbinder.jpg =500x)
 - Von den markierten Kontakten (Stiftleiste ist markiert und auch schon verlötet) eine Leitung nach außen legen, die man dann mit der "von oben" kommenden Leitung verbinden kann
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/02_BLTouch_Trigorilla.jpg)
-((Bild einfügen))
 - Fertig! :-)
 
 #### Methode 2
