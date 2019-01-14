@@ -5,13 +5,13 @@
 ### Was wird benötigt?
 - Fertig verdrahteter BLTouch
 - Grundkenntnisse in Marlin-Konfiguration
-- Grundkenntnnise im Kompilieren der Marlin-Firmware
-- Möglicheit, um einzelne GCode-Befehle abzusetzen
+- Grundkenntnisse im Kompilieren der Marlin-Firmware
+- Möglichkeit, um einzelne GCode-Befehle abzusetzen
 - Ausdauer, bis die Konfiguration funktioniert ;-)
 
 ### Marlin-Konfiguration
-Wie in der zugehörigen Readme von mir schon beschrieben, werden für den BLTouch tiefergehende Konfigurationen benötigt, weswegen ich keine vorkompilierten Hex-Files zur Verfügung stelle.
-Die Konfiguration in diesem Github-Repo ist auf meinen Anycubic bezogen, welche aber vermutlich auch zum grössten Teil bei allen anderen funktionieren sollten.
+Wie in der zugehörigen Readme von mir schon beschrieben, werden für den BLTouch tiefergehende Konfigurationen benötigt, weswegen ich keine vorkompilierten Hex-Files zur Verfügung stelle(n werde).
+Die Konfiguration in diesem Github-Repo ist auf meinen Anycubic bezogen, welche aber vermutlich auch zum grössten Teil bei allen anderen funktionieren sollten (abgesehen vom Stepper-Typ, Drehrichtung der Stepper und den PID-Werten)
 
 Bevor es an die Einstellung des BLTouch geht, prüft bitte folgende Stellen in der Datei Configuration.h:
 
@@ -22,14 +22,18 @@ Bevor es an die Einstellung des BLTouch geht, prüft bitte folgende Stellen in d
 - Zeile 888-889 -> Maximaler Verfahrweg ab Position 0 (X ist etwas mehr, da ich die Funktion Clean Nozzle nutze)
 - Zeile 892-894 -> Offset des Endstops zur Position 0
 
-Bitte prüft diese Einstellungen, kompiliert die Firmware mit diesen Änderungen und prüft dann das Verhalten eures Druckers.
+Wenn ihr vorher eure Firmware selber kompiliert habt, dann könnt ihr auch eure Konfiguration mit meiner vergleichen.
+Bevor ihr die neue Firmware flasht, lest auch bitte eure aktuellen Firmware-Einstellungen mittels M503 aus und sichert diese auf eurem PC.
+
+Wenn ihr der Meinung seid, dass alle Einstellungen korrekt sind, dann kompiliert die Firmware mit diesen Änderungen, flasht das erzeugte Hex-File und prüft dann das Verhalten eures Druckers.
 Zum Testen der Drehrichtung aller Steppermotoren den Druckkopf von Hand mittig positionieren und dann mit GCodes oder dem Drucker-Display vorsichtig mit minimalen Schritten jede Achse einzeln verfahren.
+Das Verhalten der Endstops sollte sich nicht geändert haben, aber zur Vorsicht könnt ihr während des Verfahrens ja den Endstop auch mal mit der Hand betätigen.
 Sollte alles korrekt sein, dann geht es weiter mit den BLTouch-spezifischen Einstellungen.
 
 ###BLTouch-Konfiguration
 Folgende Zeilen in der Datei Configuration.h sind zum Einstellen des BLTouch noch notwendig, bzw. müssen auf die eigenen Bedürfnisse angepasst werden:
 
-- Zeile 785 -> Abstand BLTouch zur Nozzle auf der X-Achse (ist der BLTouch links von der Nozzle montiert, hier einen negativen Wert eintragen; ansonsten einen positivieren Wert)
+- Zeile 785 -> Abstand BLTouch zur Nozzle auf der X-Achse (ist der BLTouch links von der Nozzle montiert, hier einen negativen Wert eintragen; ansonsten einen positiven Wert)
 - Zeile 786 -> Abstand BLTouch zur Nozzle auf der Y-Achse (da beim Stock Druckkopf der BLTouch Halter nicht anders montiert werden kann, ist hier ein negativer Wert einzutragen)
 - Zeile 787 -> Abstand BLTouch zur Nozzle auf der Z-Achse (anfangs erstmal auf 0 einstellen; Einstellung wird hinterher vorgenommen)
 - Zeile 982-986 -> Hier könnt ihr das BLTouch Messverfahren auswählen. Ich habe mich für AUTO_BED_LEVELING_BILINEAR entschieden, da dies am meisten Sinn macht. Erläuterung zu jedem einzelnen Modus findet ihr direkt in der Konfigurations-Datei
@@ -38,7 +42,7 @@ Folgende Zeilen in der Datei Configuration.h sind zum Einstellen des BLTouch noc
 
 Für den ersten Test könnt ihr also obige Zeile anpassen, eine Firmware kompilieren und flashen.
 
-Folgende Tests bieten sich anfangs an:
+Folgende Testschritte bieten sich anfangs an:
 
 - M502 (Einstellung aus Firmware laden)
 - M500 (Einstellungen im EEPROM speichern)
@@ -49,10 +53,10 @@ Folgende Tests bieten sich anfangs an:
 - G1 X110 Y110 Z150 (Druckkopf mittig und auf Höhe Z=150 posistionieren)
 - G29 (Achse fährt auf den ersten Messpunkt (X10 Y10) , der Pin wird ausgefahren und der Druckkopf fährt runter)
 
-Beim ersten Runterfahren des Druckkopfs kann man den Servo Pin des BLTouch eindrücken, um die Funktion zu testen. Wenn der Druckkopf danach auf den nächsten Messpunkt fährt, dann wird der BLTouch korrekt erkannt und alles ist gut.<br>
-**Sollte beim eindrücken des Pins nichts passieren, dann den Drucker SOFORT ausschalten**
+Beim ersten Runterfahren des Druckkopfs kann man den Servo Pin des BLTouch betätigen, um die Funktion zu testen. Wenn der Druckkopf danach auf den nächsten Messpunkt fährt, dann wird der BLTouch korrekt erkannt und alles ist gut.<br>
+**!! Sollte beim eindrücken des Pins nichts passieren, dann den Drucker SOFORT ausschalten, bevor ihr in eure Mechanik bzw. das Heatbed fahrt !!**
 
-Wenn es bis hierhin keine Probleme gegeben haben sollte, dann könnt erneut den G29 Befehl ausführen und komplett abschließen lassen.
+Wenn es bis hierhin keine Probleme gegeben haben sollte, dann könnt ihr erneut den G29 Befehl ausführen und komplett abschließen lassen.
 Hierbei sollte das eingestellte Raster abgefahren werden und jeder einzelne Messpunkt mit dem BLTouch gemessen werden.
 Zum Abschluss seht ihr auf der Konsole die Messergebnisse.
 
@@ -61,16 +65,18 @@ Hier kommentiert ihr die Zeile 909 aus ("//" am Anfang der Zeile einfügen), kom
 **!! Achtung !! Hiermit wird der Software-Endstop deaktiviert !! Wenn ihr jetzt nicht aufpasst, dann könnt ihr unter Umständen in die Mechanik bzw. das Heizbett fahren !!**
 
 Folgende Schritte ausführen:
+
 - G28 (Homing wird gestartet)
 - G1 Z5 (Druckkopf anheben)
 - G29 (Messpunkte mit BLTouch anfahren)
 - G1 X110 Y110 Z5 (Druckkopf wieder mittig anfahren)
 - In langsamen Schritten den Druckkopf absenken, bis ihr die richtige Höhe von Nozzle zum Heizbett erreicht habt (Blatt Papier oder Kassenbon zwischenlegen)
-- Mit M114 die aktuelle Position auslesen
-Die Z-Position ist euer Z-Offset, der für den BLTouch notwendig ist.
+- Mit M114 die aktuelle Position auslesen (die Z-Position ist euer Z-Offset, der für den BLTouch notwendig ist)
 - Zum Test M851 "Z-Wert" eingeben (z.B. M851 Z-0.5)
 - M500 (Wert im EEPROM speichern)
 - Homing erneut ausführen (G28 und G29)
 - G1 X110 Y110 Z5 (Druckkopf wieder mittig anfahren)
 
-Wenn ihr jetzt wieder langsam den Druckkopf absenkt und auf Z=0 fahrt, dann sollte der Abstand wie vorher ermittelt passen.
+Wenn ihr jetzt wieder langsam den Druckkopf absenkt und auf Z=0 fahrt, dann sollte der Abstand wie vorher ermittelt passen
+
+(to be continued..)
