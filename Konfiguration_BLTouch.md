@@ -39,7 +39,7 @@ Folgende Tests bieten sich anfangs an:
 - M280 P0 S90 (Pin wird eingezogen)
 - G28 (Homing sollte wie üblich erfolgen)
 - G1 Z20 (Z-Achse anheben)
-- G1 X110 Y110 Z150 (Druckkopf mittig und auf Höhe Z=150 posistionieren)
+- G1 X110 Y110 Z150 (Druckkopf mittig und auf Höhe Z=150 positionieren)
 - G29 (Achse fährt auf den ersten Messpunkt (X10 Y10) , der Pin wird ausgefahren und der Druckkopf fährt runter)
 
 Beim ersten Runterfahren des Druckkopfs kann man den Servo Pin des BLTouch eindrücken, um die Funktion zu testen. Wenn der Druckkopf danach auf den nächsten Messpunkt fährt, dann wird der BLTouch korrekt erkannt und alles ist gut.
