@@ -1,7 +1,7 @@
 # Konfiguration BLTouch
 
 ### Was wird benötigt?
-- Fertig verdrahteter BLTouch
+- Fertig verdrahteter BLTouch (siehe vorheriger Punkt im Wiki)
 - Grundkenntnisse in Marlin-Konfiguration
 - Grundkenntnisse im Kompilieren der Marlin-Firmware
 - Möglichkeit, um einzelne GCode-Befehle abzusetzen
@@ -28,7 +28,7 @@ Zum Testen der Drehrichtung aller Steppermotoren den Druckkopf von Hand mittig p
 Das Verhalten der Endstops sollte sich nicht geändert haben, aber zur Vorsicht könnt ihr während des Verfahrens ja den Endstop auch mal mit der Hand betätigen.
 Sollte alles korrekt sein, dann geht es weiter mit den BLTouch-spezifischen Einstellungen.
 
-###BLTouch-Konfiguration
+### BLTouch-Konfiguration
 Folgende Zeilen in der Datei Configuration.h sind zum Einstellen des BLTouch noch notwendig, bzw. müssen auf die eigenen Bedürfnisse angepasst werden:
 
 - Zeile 785 -> Abstand BLTouch zur Nozzle auf der X-Achse (ist der BLTouch links von der Nozzle montiert, hier einen negativen Wert eintragen; ansonsten einen positiven Wert)
