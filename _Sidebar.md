@@ -2,4 +2,8 @@
 -----------------------<br>
 **BLTouch**<br>
 [Aufbauplan](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki/Aufbauplan_BLTouch)<br>
-[Konfiguration](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki/Konfiguration_BLTouch)  
+[Konfiguration](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki/Konfiguration_BLTouch)<br>
+-----------------------<br>
+**Kalibrieren**<br>
+[XYZ-Achsen](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki/Kalibrieren_XYZ-Achsen)<br>
+[Extruder](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki/Kalibrieren-Extruder)
