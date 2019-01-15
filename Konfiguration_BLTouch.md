@@ -1,5 +1,3 @@
-
-
 # Konfiguration BLTouch
 
 ### Was wird benötigt?
@@ -102,4 +100,4 @@ Zum Nutzen der BLTouch Funktion:
 
 Diese beiden Befehle müssen dann auch in euren Start-GCode übernommen werden.
 
-** Viel Spaß beim Testen und Nutzen des BLTouch **
+**Viel Spaß beim Testen und Nutzen des BLTouch**
