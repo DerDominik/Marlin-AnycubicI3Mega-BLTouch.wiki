@@ -58,7 +58,12 @@ Beim ersten Runterfahren des Druckkopfs kann man den Servo Pin des BLTouch betä
 
 Wenn es bis hierhin keine Probleme gegeben haben sollte, dann könnt ihr erneut den G29 Befehl ausführen und komplett abschließen lassen.
 Hierbei sollte das eingestellte Raster abgefahren werden und jeder einzelne Messpunkt mit dem BLTouch gemessen werden.
-Zum Abschluss seht ihr auf der Konsole die Messergebnisse.
+Im Anschluss werden die ermittelten Messwerte angezeigt. Zum aktivieren könnt ihr folgenden Befehl absetzen:
+
+- M420 S1
+
+Wenn ihr jetzt z.B. mit dem Druckkopf auf der X-Achse langsam von ganz links nach rechts fahrt, dann solltet ihr an den Z-Kupplungen sehen, dass diese sich leicht mitdrehen (je nach ermitteltem Wert). 
+
 
 Als nächstest geht es wieder an die Konfiguration der Firmware.
 Hier kommentiert ihr die Zeile 909 aus ("//" am Anfang der Zeile einfügen), kompiliert die Firmware neu und flasht diese.<br>
@@ -77,6 +82,24 @@ Folgende Schritte ausführen:
 - Homing erneut ausführen (G28 und G29)
 - G1 X110 Y110 Z5 (Druckkopf wieder mittig anfahren)
 
-Wenn ihr jetzt wieder langsam den Druckkopf absenkt und auf Z=0 fahrt, dann sollte der Abstand wie vorher ermittelt passen
+Wenn ihr jetzt wieder langsam den Druckkopf absenkt und auf Z=0 fahrt, dann sollte der Abstand wie vorher ermittelt passen.
 
-(to be continued..)
+Seid ihr mit dem Ergebnis zufrieden, dann könnt ihr den M851-Wert direkt in eure Firmware integrieren und auch den Software-Endstop wieder aktivieren.
+
+Zeile 787 -> Wert übernehmen
+Zeile 909 -> Aktivieren ("//" wieder entfernen)
+
+Danach wieder kompilieren, flashen und folgende Befehle absetzen:
+
+- M502 (Einstellung aus Firmware laden)
+- M500 (Einstellungen im EEPROM speichern)
+
+Danach sollten die Settings alle passen, und ihr könnt die Funktionen nochmal testen.
+Zum Nutzen der BLTouch Funktion:
+
+- G29 (nach dem Homing)
+- M420 S1 (Mesh Werte aktivieren)
+
+Diese beiden Befehle müssen dann auch in euren Start-GCode übernommen werden.
+
+**Viel Spaß beim Testen und Nutzen des BLTouch :-) **
