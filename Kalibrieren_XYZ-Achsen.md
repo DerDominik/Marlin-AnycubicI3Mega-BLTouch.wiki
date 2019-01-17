@@ -34,7 +34,7 @@ Und hier wurden Scheiben mit 20 Zähnen verbaut
 
 Wie bringen wir das jetzt zusammen?<br>
 Auch wieder ganz einfach, und zwar mit folgender Formel:<br>
-$$Schritte pro mm = (Vollschritte  pro  Umdrehung * Anzahl Mikroschritte) / (Zahnriementeilung * Zähnezahl)$$
+**Schritte pro mm = (Vollschritte  pro  Umdrehung * Anzahl Mikroschritte) / (Zahnriementeilung * Zähnezahl)**<br>
 Mit den obigen Werten bekommen wir also folgendes Ergebnis:<br>
 (200*16)/(2x20) = 80
 
