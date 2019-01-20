@@ -19,7 +19,7 @@ Hier gibt es zwei Möglichkeiten, bei der ich näher auf die von mir genutzte M�
 Die erste Methode hat den Vorteil, dass man zwei Leitungen des BLTouch direkt an die Hotend-Platine anlöten kann, da diese über die bestehende Leitungskette schon mit dem Mainboard verbunden sind. Allerdings ist das anlöten etwas fricklig, weswegen sich für Ungeübte unter Umständen die zweite Methode anbietet.
 
 #### Methode 1
-- Abdeckung des Druckkopfs sowie die Interface-Platine demontieren und die beiden Pins wie im Bild anlöten (es handelt sich um die beiden äußeren Pins auf der rechten Seite der unteren Leiste)<br>
+- Abdeckung des Druckkopfs sowie die Interface-Platine demontieren und die beiden Pins wie im Bild anlöten (es handelt sich um den zweiten und dritten Pin von rechts auf der unteren Leiste)<br>
 ![](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/raw/master/wiki/01_BLTouch_Hotend.jpg)
 - Vom BLTouch Signal und Ground (Schwarz und Weiß) mit einem 2-poligen Dupont Stecker konfektionieren. Vorteil ist, dass man bei Bedarf die Verbindung trennen kann
 - Die anderen 3 Signale auch mit einem 3-poligen Dupont Stecker konfektionieren und die Leitungslänge nur so lang wählen, dass dieser aus dem Druckkopf rauskommt<br>
