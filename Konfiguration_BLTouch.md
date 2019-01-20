@@ -4,8 +4,12 @@
 - Fertig verdrahteter BLTouch (siehe vorheriger Punkt im Wiki)
 - Grundkenntnisse in Marlin-Konfiguration
 - Grundkenntnisse im Kompilieren der Marlin-Firmware
+- Notepad++ zum editireren der Konfiguration
 - Möglichkeit, um einzelne GCode-Befehle abzusetzen
 - Ausdauer, bis die Konfiguration funktioniert ;-)
+
+### Allgemein zum Flashen
+Wenn ich weiter unten davon schreibe, dass die kompilierte .hex File geflasht werden, nehmt hier die erzeugte Datei "Marlin.ino.mega.hex"
 
 ### Marlin-Konfiguration
 Wie in der zugehörigen Readme von mir schon beschrieben, werden für den BLTouch tiefergehende Konfigurationen benötigt, weswegen ich keine vorkompilierten Hex-Files zur Verfügung stelle(n werde).
