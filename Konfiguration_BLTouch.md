@@ -5,7 +5,7 @@
 - Grundkenntnisse in Marlin-Konfiguration
 - Grundkenntnisse im Kompilieren der Marlin-Firmware
 - Notepad++ zum editireren der Konfiguration
-- Möglichkeit, um einzelne GCode-Befehle abzusetzen
+- Möglichkeit, um einzelne GCode-Befehle abzusetzen (z.B. Octoprint oder Pronterface)
 - Ausdauer, bis die Konfiguration funktioniert ;-)
 
 ### Allgemein zum Flashen
@@ -44,7 +44,7 @@ Folgende Zeilen in der Datei Configuration.h sind zum Einstellen des BLTouch noc
 
 Für den ersten Test könnt ihr also obige Zeile anpassen, eine Firmware kompilieren und flashen.
 
-Folgende Testschritte bieten sich anfangs an:
+Danach folgende Schritte durchführen:
 
 - M502 (Einstellung aus Firmware laden)
 - M500 (Einstellungen im EEPROM speichern)
@@ -52,7 +52,7 @@ Folgende Testschritte bieten sich anfangs an:
 - M280 P0 S90 (Pin wird eingezogen)
 - G28 (Homing sollte wie üblich erfolgen)
 - G1 Z20 (Z-Achse anheben)
-- G1 X110 Y110 Z150 (Druckkopf mittig und auf Höhe Z=150 posistionieren)
+- G1 X110 Y110 Z100 (Druckkopf mittig und auf Höhe Z=100 posistionieren)
 - G29 (Achse fährt auf den ersten Messpunkt (X10 Y10) , der Pin wird ausgefahren und der Druckkopf fährt runter)
 
 Beim ersten Runterfahren des Druckkopfs kann man den Servo Pin des BLTouch betätigen, um die Funktion zu testen. Wenn der Druckkopf danach auf den nächsten Messpunkt fährt, dann wird der BLTouch korrekt erkannt und alles ist gut.<br>
@@ -79,17 +79,18 @@ Folgende Schritte ausführen:
 - G1 X110 Y110 Z5 (Druckkopf wieder mittig anfahren)
 - In langsamen Schritten den Druckkopf absenken, bis ihr die richtige Höhe von Nozzle zum Heizbett erreicht habt (Blatt Papier oder Kassenbon zwischenlegen)
 - Mit M114 die aktuelle Position auslesen (die Z-Position ist euer Z-Offset, der für den BLTouch notwendig ist)
-- Zum Test M851 "Z-Wert" eingeben (z.B. M851 Z-0.5)
+- M851 "Z-Wert" eingeben (z.B. M851 Z-0.5)
 - M500 (Wert im EEPROM speichern)
 - Homing erneut ausführen (G28 und G29)
 - G1 X110 Y110 Z5 (Druckkopf wieder mittig anfahren)
 
 Wenn ihr jetzt wieder langsam den Druckkopf absenkt und auf Z=0 fahrt, dann sollte der Abstand wie vorher ermittelt passen.
+Passt der Abstand nicht, dann nochmal obige Schritte wiederholen. Evtl. auch wieder M851=0 einstellen.
 
 Seid ihr mit dem Ergebnis zufrieden, dann könnt ihr den M851-Wert direkt in eure Firmware integrieren und auch den Software-Endstop wieder aktivieren.
 
-Zeile 787 -> Wert übernehmen
-Zeile 909 -> Aktivieren ("//" wieder entfernen)
+- Zeile 787 -> Obigen ermittelten Wert eintragen
+- Zeile 909 -> Aktivieren ("//" wieder entfernen)
 
 Danach wieder kompilieren, flashen und folgende Befehle absetzen:
 
