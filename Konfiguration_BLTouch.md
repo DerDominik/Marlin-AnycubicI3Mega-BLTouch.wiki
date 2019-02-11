@@ -42,6 +42,8 @@ Folgende Zeilen in der Datei Configuration.h sind zum Einstellen des BLTouch noc
 - Zeile 1029 -> Anzahl der Messpunkte (3 bedeutet ein 3x3 Raster)
 - Zeile 1033-1036 -> Hier definiert ihr die äußeren Ecken des Messrasters. Ich habe versucht, die äußersten Kanten anzufahren bzw. auszumessen
 
+**!! Die voreingestellten Werte des Messrasters beziehen sich auf eine Montage des BLTouch-Halters direkt vor der Nozzle (siehe Aufbauplan im Wiki). Solltet ihr einen anderen Halter bzw. Druckkopf verbaut haben, dann müssen die Punkte des Rasters auch angepasst werden !!**
+
 Für den ersten Test könnt ihr also obige Zeile anpassen, eine Firmware kompilieren und flashen.
 
 Danach folgende Schritte durchführen:
@@ -88,6 +90,9 @@ Wenn ihr jetzt wieder langsam den Druckkopf absenkt und auf Z=0 fahrt, dann soll
 Passt der Abstand nicht, dann nochmal obige Schritte wiederholen. Evtl. auch wieder M851=0 einstellen.
 
 Seid ihr mit dem Ergebnis zufrieden, dann könnt ihr den M851-Wert direkt in eure Firmware integrieren und auch den Software-Endstop wieder aktivieren.
+
+**!! Achtung !! Der ermittelte Wert sollte eine "gerade" Zahl sein (0,4, 0,5, 0,6, ...) Falls man überhaupt nicht auf einen geraden Wert kommt, dann evtl. am BLTouch Halter mit einer Unterlegscheibe die Höhe ändern !!**
+
 
 - Zeile 787 -> Obigen ermittelten Wert eintragen
 - Zeile 909 -> Aktivieren ("//" wieder entfernen)
